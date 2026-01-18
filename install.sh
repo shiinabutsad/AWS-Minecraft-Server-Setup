@@ -18,4 +18,4 @@ sudo mkswap /swapfile
 sudo swapon /swapfile
 echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 
-echo "✅ Kurulum Tamamlandı! Sunucu dosyasını indirip başlatabilirsin."
+echo "✅ Kurulum Tamamlandı! Sunucu dosyasını indirip başlatabilirsin!"
